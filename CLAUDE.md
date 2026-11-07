@@ -46,7 +46,7 @@ PyTorch volontairement **non installé** (2–3 Go) : seulement si un MLP le jus
 
 ## 5. Prochaines étapes
 
-6. **Organisation des dossiers + Git** (structure en place ; visibilité privée du dépôt à confirmer par Afif) :
+6. **Organisation des dossiers + Git** (structure en place ; dépôt GitHub confirmé privé par Afif, seul collaborateur) :
    ```
    gci2026/                 # racine = compétition
      data/raw/              # train.csv, test.csv, sample_submission.csv (non versionnés)

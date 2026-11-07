@@ -15,7 +15,7 @@ Audit initial réalisé sur le commit `c7ee277`, puis configuration du projet su
 | 3. Bibliothèques | Terminée (`pip check` sans problème) |
 | 4. Jupyter | Terminée (notebook exécuté avec le Python du venv) |
 | 5. Test de l'environnement | Terminée, portée limitée (xgboost, catboost, optuna, shap et GPU non testés) |
-| 6. Dossiers + Git | Partielle : visibilité privée du dépôt et push à confirmer |
+| 6. Dossiers + Git | Terminée (structure, ignores et push vérifiés ; dépôt privé confirmé par Afif, API anonyme en 404) |
 | 7. Tutoriel + 1re soumission | Non commencée |
 
 Avancement estimé : environ 5 % du projet (estimation). Aucun des 8 jalons n'est atteint.
@@ -54,7 +54,6 @@ Avancement estimé : environ 5 % du projet (estimation). Aucun des 8 jalons n'es
 
 ### Problèmes ouverts
 
-- Confirmer que le dépôt GitHub est privé (Afif).
 - Demander aux TA comment citer les sessions Claude Code, qui n'ont pas forcément d'URL partageable.
 - Compléter `00_env_check.ipynb` (facultatif).
 - Aucun code de `src/` ne sera inclus dans le ZIP du tutoriel tel quel : à garder en tête si `src/` est utilisé.
