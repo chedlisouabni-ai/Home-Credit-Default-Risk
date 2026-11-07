@@ -12,12 +12,15 @@ __pycache__/
 .env.*
 !.env.example
 
-# Competition data
-data/raw/
-data/processed/
+# Data (any level). src/data/ holds code, not data.
+data/
+!src/data/
 
 # Generated outputs
-submissions/
+output/
+*.zip
+catboost_info/
+submissions/*.csv
 figures/
 reports/
 
