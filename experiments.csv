@@ -2,6 +2,6 @@ date,experiment_id,commit,description,features,model,cv_auc_mean,cv_auc_std,publ
 2026-11-07,exp000,c23cb55,Official tutorial baseline (pandas 3 fixes) - single 70/30 holdout not CV,5 features (tutorial),RandomForest max_depth=10,0.6688,,0.66819,Format validated - baseline reference
 2026-11-11,exp001,94a47a9,LightGBM 5-fold StratifiedKFold seed 42 - early stopping 100 - categoricals as category dtype,32 raw features,LightGBM lr=0.05 num_leaves=31,0.7486,0.0041,0.75217,New baseline - CV/public gap +0.0036 within 1 std
 2026-11-11,exp002,019430a,exp001 + DAYS_EMPLOYED_ANOM flag + 365243 replaced by NaN,32 raw + 1 flag,LightGBM lr=0.05 num_leaves=31,0.7480,0.0033,,Neutral (-0.0006 within noise) - kept: NaN needed for ratio features
-2026-11-11,exp003,05af4b4,exp002 + 5 ratios (credit/income - annuity/income - annuity/credit - goods/credit - employed/birth),32 raw + 1 flag + 5 ratios,LightGBM lr=0.05 num_leaves=31,0.7553,0.0035,,Kept: +0.0073 vs exp002 - 5/5 folds up
+2026-11-11,exp003,05af4b4,exp002 + 5 ratios (credit/income - annuity/income - annuity/credit - goods/credit - employed/birth),32 raw + 1 flag + 5 ratios,LightGBM lr=0.05 num_leaves=31,0.7553,0.0035,0.76212,Kept: +0.0073 vs exp002 - 5/5 folds up
 2026-11-11,exp004,e1bbfb1,exp003 + EXT_SOURCE mean/min/max/std/prod/nan_count,exp003 + 6 EXT aggregates,LightGBM lr=0.05 num_leaves=31,0.7552,0.0030,,Rejected: neutral (-0.0001) - trees already combine EXT_SOURCE
 
