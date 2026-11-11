@@ -5,3 +5,4 @@ date,experiment_id,commit,description,features,model,cv_auc_mean,cv_auc_std,publ
 2026-11-11,exp003,05af4b4,exp002 + 5 ratios (credit/income - annuity/income - annuity/credit - goods/credit - employed/birth),32 raw + 1 flag + 5 ratios,LightGBM lr=0.05 num_leaves=31,0.7553,0.0035,0.76212,Kept: +0.0073 vs exp002 - 5/5 folds up
 2026-11-11,exp004,e1bbfb1,exp003 + EXT_SOURCE mean/min/max/std/prod/nan_count,exp003 + 6 EXT aggregates,LightGBM lr=0.05 num_leaves=31,0.7552,0.0030,,Rejected: neutral (-0.0001) - trees already combine EXT_SOURCE
 2026-11-11,exp005,1027aa9,exp003 + learning_rate 0.05 -> 0.02,32 raw + 1 flag + 5 ratios,LightGBM lr=0.02 num_leaves=31,0.7558,0.0040,,Kept: +0.0005 - 4/5 folds up - no added complexity (only ~3x slower)
+2026-11-11,exp006,41ed8ed,exp005 + colsample_bytree 0.8,32 raw + 1 flag + 5 ratios,LightGBM lr=0.02 num_leaves=31 colsample=0.8,0.7570,0.0033,PUBLIC,Kept: +0.0012 - 4/5 folds up - weak folds gain most
