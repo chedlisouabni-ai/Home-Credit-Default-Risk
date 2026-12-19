@@ -5,7 +5,6 @@
 ## Objectif
 
 - **Compétition** (à la racine) : prédire la probabilité de défaut de paiement (Home Credit), métrique AUC ROC.
-- **Devoir final** (`final_assignment/`) : proposition business chiffrée à partir des données télécom.
 
 ## Installation
 
