@@ -1,6 +1,6 @@
 # GCI World 2026
 
-Dépôt privé : le code de la compétition et le devoir final ne doivent pas être partagés.
+
 
 ## Objectif
 
